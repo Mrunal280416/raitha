@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">ರೈತ-ವಾರ್ತಾ</string>
+    <string name="daily_farming_tip">ದೈನಂದಿನ ಕೃಷಿ ಸಲಹೆ</string>
+    <string name="crop_categories">ಬೆಳೆ ವಿಭಾಗಗಳು</string>
+    <string name="success_stories">ಯಶೋಗಾಥೆಗಳು</string>
+    <string name="ask_expert">ತಜ್ಞರನ್ನು ಕೇಳಿ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="stories">ಕಥೆಗಳು</string>
+    <string name="bookmarks">ಉಳಿಸಿದವು</string>
+    <string name="save_tip">ಸಲಹೆ ಉಳಿಸಿ</string>
+    <string name="remove_bookmark">ಉಳಿಸಿದುದನ್ನು ತೆಗೆದುಹಾಕಿ</string>
+    <string name="recommended_action">ಮಾಡಬೇಕಾದ ಕ್ರಮ</string>
+    <string name="pest_control_format">ಕೀಟ ನಿಯಂತ್ರಣ: %1$s</string>
+    <string name="weather_advice_format">ಹವಾಮಾನ: %1$s</string>
+    <string name="fertilizer_guidance_format">ಗೊಬ್ಬರ: %1$s</string>
+    <string name="select_crop">ಬೆಳೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="question_hint">ನಿಮ್ಮ ಕೃಷಿ ಪ್ರಶ್ನೆ ಬರೆಯಿರಿ</string>
+    <string name="upload_crop_image">ಬೆಳೆ ಚಿತ್ರ ಅಪ್ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="get_ai_advice">AI ಸಲಹೆ ಪಡೆಯಿರಿ</string>
+    <string name="ai_advice">AI ಸಲಹೆ</string>
+    <string name="offline_ready">ಆಫ್‌ಲೈನ್ ಮಾಹಿತಿ ಸಿದ್ಧವಾಗಿದೆ</string>
+    <string name="language_kannada">ಕನ್ನಡ ಬೆಂಬಲ</string>
+    <string name="high_contrast">ಹೈ ಕಾಂಟ್ರಾಸ್ಟ್ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="loading">ಕೃಷಿ ಸಲಹೆಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ</string>
+    <string name="error_loading">ಮಾಹಿತಿ ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಉಳಿಸಿದ ಸಲಹೆಗಳು ತೋರಿಸಲಾಗುತ್ತಿವೆ.</string>
+    <string name="image_preview">ಬೆಳೆ ಚಿತ್ರದ ಪೂರ್ವವೀಕ್ಷಣೆ</string>
+    <string name="content_desc_crop_image">ಬೆಳೆ ಚಿತ್ರ</string>
+    <string name="content_desc_farmer_image">ರೈತ ಚಿತ್ರ</string>
+    <string name="all_crops">ಎಲ್ಲಾ</string>
+    <string name="paddy">ಭತ್ತ</string>
+    <string name="coconut">ತೆಂಗು</string>
+    <string name="tomato">ಟೊಮ್ಯಾಟೊ</string>
+    <string name="areca_nut">ಅಡಿಕೆ</string>
+    <string name="cotton">ಹತ್ತಿ</string>
+    <string name="maize">ಮೆಕ್ಕೆಜೋಳ</string>
+</resources>

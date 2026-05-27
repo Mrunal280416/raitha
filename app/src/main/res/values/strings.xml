@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Raitha-Varta</string>
+    <string name="daily_farming_tip">Daily Farming Tip</string>
+    <string name="crop_categories">Crop Categories</string>
+    <string name="success_stories">Success Stories</string>
+    <string name="ask_expert">Ask Expert</string>
+    <string name="settings">Settings</string>
+    <string name="home">Home</string>
+    <string name="stories">Stories</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="save_tip">Save tip</string>
+    <string name="remove_bookmark">Remove bookmark</string>
+    <string name="recommended_action">Recommended Action</string>
+    <string name="pest_control_format">Pest control: %1$s</string>
+    <string name="weather_advice_format">Weather: %1$s</string>
+    <string name="fertilizer_guidance_format">Fertilizer: %1$s</string>
+    <string name="select_crop">Select crop</string>
+    <string name="question_hint">Type your farming question</string>
+    <string name="upload_crop_image">Upload crop image</string>
+    <string name="get_ai_advice">Get AI Advice</string>
+    <string name="ai_advice">AI Advice</string>
+    <string name="offline_ready">Offline data ready</string>
+    <string name="language_kannada">Kannada support</string>
+    <string name="high_contrast">High contrast cards</string>
+    <string name="loading">Loading farming tips</string>
+    <string name="error_loading">Could not load data. Showing saved tips.</string>
+    <string name="image_preview">Crop image preview</string>
+    <string name="content_desc_crop_image">Crop image</string>
+    <string name="content_desc_farmer_image">Farmer image</string>
+    <string name="all_crops">All</string>
+    <string name="paddy">Paddy</string>
+    <string name="coconut">Coconut</string>
+    <string name="tomato">Tomato</string>
+    <string name="areca_nut">Areca Nut</string>
+    <string name="cotton">Cotton</string>
+    <string name="maize">Maize</string>
+</resources>

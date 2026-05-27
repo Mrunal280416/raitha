@@ -1,0 +1,13 @@
+<resources>
+    <color name="green_900">#143D2A</color>
+    <color name="green_700">#236B45</color>
+    <color name="green_500">#3E8E57</color>
+    <color name="leaf_100">#E8F5DF</color>
+    <color name="field_50">#F8FBF2</color>
+    <color name="soil_700">#6B4F2A</color>
+    <color name="sun_500">#F5B942</color>
+    <color name="tomato_500">#D8583B</color>
+    <color name="text_primary">#102018</color>
+    <color name="text_secondary">#44534A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
